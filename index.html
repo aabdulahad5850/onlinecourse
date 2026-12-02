@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COURSES.EDU</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="box1">
+    <div id="preloader" class="box2">
+        <div class="box3">
+            <div class="box4"></div>
+            <span class="box5">COURSES.EDU</span>
+        </div>
+    </div>
+
+    <div id="drawerBackdrop" class="box6"></div>
+
+    <aside id="wishlistDrawer" class="box7">
+        <div class="box8">
+            <div class="box9">
+                <i class="fa-regular fa-bookmark"></i>
+                <h2 class="box10">Saved Courses</h2>
+            </div>
+            <button type="button" id="closeWishlistBtn" class="box11">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div id="wishlistItems" class="box12"></div>
+    </aside>
+
+    <aside id="cartDrawer" class="box13">
+        <div class="box14">
+            <div class="box403">
+                <i class="fa-solid fa-bag-shopping box404"></i>
+                <h2 class="box15">Enrollment Bag</h2>
+                <span id="cartDrawerBadge" class="box405">0 items</span>
+            </div>
+            <button type="button" id="closeCartBtn" class="box16">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div id="cartItems" class="box17"></div>
+        <div class="box18">
+            <div class="box406">
+                <span class="box407">Course Access</span>
+                <span class="box408">Lifetime + Labs</span>
+            </div>
+            <div class="box19">
+                <span class="box20">Total</span>
+                <strong id="cartTotal" class="box21">$0.00</strong>
+            </div>
+            <button type="button" id="checkoutBtn" class="box22">Confirm Enrollment</button>
+        </div>
+    </aside>
+
+    <header class="box23">
+        <div class="box24">
+            <a href="#top" class="box25">
+                <span class="box26">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </span>
+                <span class="box27">COURSES.EDU</span>
+            </a>
+
+            <nav class="box28">
+                <a href="#courses" class="box29">Courses</a>
+                <a href="#lessons" class="box30">Lessons</a>
+                <a href="#mentors" class="box31">Mentors</a>
+                <a href="#progress" class="box32">Progress</a>
+                <a href="#cabinet" class="box33">Cabinet</a>
+                <a href="#certificates" class="box34">Certificates</a>
+                <a href="#reviews" class="box409">Reviews</a>
+            </nav>
+
+            <div class="box35">
+                <button type="button" id="themeToggleBtn" class="box36">
+                    <i id="themeIcon" class="fa-solid fa-sun"></i>
+                </button>
+                <button type="button" id="openWishlistBtn" class="box37">
+                    <i class="fa-regular fa-bookmark"></i>
+                    <span id="wishlistCount" class="box38">0</span>
+                </button>
+                <button type="button" id="openCartBtn" class="box39">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="cartCount" class="box40">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="top" class="box41">
+        <section class="box42 reveal-on-scroll">
+            <div class="box43">
+                <div class="box44">
+                    <div class="box45">
+                        <span class="box46"></span>
+                        <span>STRUCTURED ENGINEERING CURRICULUM</span>
+                    </div>
+                    <h1 class="box47">Master modern software systems with hands-on courses.</h1>
+                    <p class="box48">Follow guided modules, inspect practical lessons, track personal progress, and earn verified certificates.</p>
+                    <div class="box49">
+                        <a href="#courses" class="box50">Explore Courses</a>
+                        <button type="button" id="heroDemoBtn" class="box51">Preview Lesson</button>
+                    </div>
+                    <div class="box52">
+                        <div class="box53">
+                            <strong data-target="48" class="box54">0</strong>
+                            <span class="box55">Guided Courses</span>
+                        </div>
+                        <div class="box56">
+                            <strong data-target="320" class="box57">0</strong>
+                            <span class="box58">Video Lessons</span>
+                        </div>
+                        <div class="box59">
+                            <strong data-target="19" class="box60">0</strong>
+                            <span class="box61">Active Mentors</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="box62">
+                    <div class="box63">
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80" alt="" class="box64">
+                        <div class="box65">
+                            <div class="box66">
+                                <i class="fa-solid fa-layer-group"></i>
+                            </div>
+                            <div class="box67">
+                                <span class="box68">FEATURED TRACK</span>
+                                <strong class="box69">Full-Stack Architecture</strong>
+                            </div>
+                            <span class="box70">$89</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="courses" class="box71 reveal-on-scroll">
+            <div class="box72">
+                <div class="box73">
+                    <div class="box74">
+                        <span class="box75">COURSE CATALOG</span>
+                        <h2 class="box76">Available Learning Tracks</h2>
+                    </div>
+                    <div class="box77">
+                        <button type="button" data-filter="all" class="box78 active">All Tracks</button>
+                        <button type="button" data-filter="frontend" class="box79">Frontend</button>
+                        <button type="button" data-filter="backend" class="box80">Backend</button>
+                        <button type="button" data-filter="data" class="box81">Data &amp; AI</button>
+                    </div>
+                </div>
+
+                <div id="courseGrid" class="box82">
+                    <article data-category="backend" class="box83">
+                        <div class="box84">
+                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=80" alt="" class="box85">
+                            <span class="box86">Backend</span>
+                            <button type="button" data-save="c1" class="box87">
+                                <i class="fa-regular fa-bookmark"></i>
+                            </button>
+                        </div>
+                        <div class="box88">
+                            <div class="box89">
+                                <span class="box90"><i class="fa-regular fa-clock"></i> 14h 20m</span>
+                                <span class="box91"><i class="fa-solid fa-star"></i> 4.9</span>
+                            </div>
+                            <h3 class="box92">Full-Stack Systems Engineering</h3>
+                            <p class="box93">Design reliable APIs, relational schemas, and clean service boundaries.</p>
+                            <div class="box94">
+                                <span class="box95">$89</span>
+                                <button type="button" data-enroll="c1" class="box96">Enroll Course</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article data-category="frontend" class="box97">
+                        <div class="box98">
+                            <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=900&q=80" alt="" class="box99">
+                            <span class="box100">Frontend</span>
+                            <button type="button" data-save="c2" class="box101">
+                                <i class="fa-regular fa-bookmark"></i>
+                            </button>
+                        </div>
+                        <div class="box102">
+                            <div class="box103">
+                                <span class="box104"><i class="fa-regular fa-clock"></i> 11h 45m</span>
+                                <span class="box105"><i class="fa-solid fa-star"></i> 4.8</span>
+                            </div>
+                            <h3 class="box106">Interface Architecture &amp; Motion</h3>
+                            <p class="box107">Build responsive layouts, stateful components, and smooth transitions.</p>
+                            <div class="box108">
+                                <span class="box109">$74</span>
+                                <button type="button" data-enroll="c2" class="box110">Enroll Course</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article data-category="data" class="box111">
+                        <div class="box112">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80" alt="" class="box113">
+                            <span class="box114">Data &amp; AI</span>
+                            <button type="button" data-save="c3" class="box115">
+                                <i class="fa-regular fa-bookmark"></i>
+                            </button>
+                        </div>
+                        <div class="box116">
+                            <div class="box117">
+                                <span class="box118"><i class="fa-regular fa-clock"></i> 16h 10m</span>
+                                <span class="box119"><i class="fa-solid fa-star"></i> 4.9</span>
+                            </div>
+                            <h3 class="box120">Applied Data &amp; Neural Pipelines</h3>
+                            <p class="box121">Structure datasets, evaluation metrics, and reproducible inference flows.</p>
+                            <div class="box122">
+                                <span class="box123">$95</span>
+                                <button type="button" data-enroll="c3" class="box124">Enroll Course</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article data-category="backend" class="box125">
+                        <div class="box126">
+                            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=80" alt="" class="box127">
+                            <span class="box128">Backend</span>
+                            <button type="button" data-save="c4" class="box129">
+                                <i class="fa-regular fa-bookmark"></i>
+                            </button>
+                        </div>
+                        <div class="box130">
+                            <div class="box131">
+                                <span class="box132"><i class="fa-regular fa-clock"></i> 12h 50m</span>
+                                <span class="box133"><i class="fa-solid fa-star"></i> 4.7</span>
+                            </div>
+                            <h3 class="box134">Cloud Infrastructure &amp; DevOps</h3>
+                            <p class="box135">Automate deployments, container health checks, and observability logs.</p>
+                            <div class="box136">
+                                <span class="box137">$82</span>
+                                <button type="button" data-enroll="c4" class="box138">Enroll Course</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="lessons" class="box139 reveal-on-scroll">
+            <div class="box140">
+                <div class="box141">
+                    <span class="box142">INTERACTIVE LESSONS</span>
+                    <h2 class="box143">Module Walkthroughs</h2>
+                </div>
+
+                <div class="box144">
+                    <div class="box145">
+                        <div class="box146">
+                            <img id="lessonPreviewImg" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80" alt="" class="box147">
+                        </div>
+                        <div class="box148">
+                            <span id="lessonBadge" class="box149">LESSON 01</span>
+                            <h3 id="lessonTitle" class="box150">Architectural Foundations &amp; Event Loops</h3>
+                            <p id="lessonDesc" class="box151">Examine execution contexts, memory lifecycle management, and predictable asynchronous task handling.</p>
+                            <div class="box152">
+                                <button type="button" id="completeLessonBtn" class="box153">Mark Lesson Completed</button>
+                                <span id="lessonDuration" class="box154"><i class="fa-regular fa-clock"></i> 28:45 mins</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="box155">
+                        <div data-lesson="0" class="box156 active">
+                            <span class="box157">01</span>
+                            <div class="box158">
+                                <h4 class="box159">Architectural Foundations &amp; Event Loops</h4>
+                                <span class="box160">Core Module • 28:45 mins</span>
+                            </div>
+                            <i class="fa-solid fa-circle-check box161"></i>
+                        </div>
+
+                        <div data-lesson="1" class="box162">
+                            <span class="box163">02</span>
+                            <div class="box164">
+                                <h4 class="box165">State Synchronization &amp; Reactive Stores</h4>
+                                <span class="box166">Core Module • 34:10 mins</span>
+                            </div>
+                            <i class="fa-regular fa-circle box167"></i>
+                        </div>
+
+                        <div data-lesson="2" class="box168">
+                            <span class="box169">03</span>
+                            <div class="box170">
+                                <h4 class="box171">Database Indexing &amp; Query Optimization</h4>
+                                <span class="box172">Core Module • 41:20 mins</span>
+                            </div>
+                            <i class="fa-regular fa-circle box173"></i>
+                        </div>
+
+                        <div data-lesson="3" class="box174">
+                            <span class="box175">04</span>
+                            <div class="box176">
+                                <h4 class="box177">End-to-End Security &amp; Token Rotation</h4>
+                                <span class="box178">Core Module • 36:05 mins</span>
+                            </div>
+                            <i class="fa-regular fa-circle box179"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="mentors" class="box180 reveal-on-scroll">
+            <div class="box181">
+                <div class="box182">
+                    <span class="box183">FACULTY &amp; MENTORS</span>
+                    <h2 class="box184">Learn From Practicing Engineers</h2>
+                </div>
+
+                <div class="box185">
+                    <article class="box186">
+                        <div class="box187">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80" alt="" class="box188">
+                        </div>
+                        <div class="box189">
+                            <span class="box190">SYSTEMS ARCHITECT</span>
+                            <h3 class="box191">Marcus Vance</h3>
+                            <p class="box192">Leads distributed backend reviews, API design critiques, and production reliability labs.</p>
+                            <div class="box193">
+                                <span><i class="fa-solid fa-book-open"></i> 14 Modules</span>
+                                <span><i class="fa-solid fa-star"></i> 4.9 Rating</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="box196">
+                        <div class="box197">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80" alt="" class="box198">
+                        </div>
+                        <div class="box199">
+                            <span class="box200">UI SYSTEMS LEAD</span>
+                            <h3 class="box201">Elena Rostova</h3>
+                            <p class="box202">Guides component architecture, accessibility standards, and responsive interface craft.</p>
+                            <div class="box203">
+                                <span><i class="fa-solid fa-book-open"></i> 11 Modules</span>
+                                <span><i class="fa-solid fa-star"></i> 4.9 Rating</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="box206">
+                        <div class="box207">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80" alt="" class="box208">
+                        </div>
+                        <div class="box209">
+                            <span class="box210">DATA ENGINEERING LEAD</span>
+                            <h3 class="box211">David K. Mercer</h3>
+                            <p class="box212">Mentors students on query tuning, pipeline validation, and analytical workflows.</p>
+                            <div class="box213">
+                                <span><i class="fa-solid fa-book-open"></i> 9 Modules</span>
+                                <span><i class="fa-solid fa-star"></i> 4.8 Rating</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="progress" class="box216 reveal-on-scroll">
+            <div class="box217">
+                <div class="box218">
+                    <span class="box219">LEARNING PROGRESS</span>
+                    <h2 class="box220">Track Your Course Milestones</h2>
+                </div>
+
+                <div class="box221">
+                    <div class="box222">
+                        <div class="box223">
+                            <div class="box224">
+                                <span class="box225">OVERALL COMPLETION</span>
+                                <strong id="overallPercentText" class="box226">72%</strong>
+                            </div>
+                            <div class="box227">
+                                <span class="box228"></span>
+                                <span>Active Semester</span>
+                            </div>
+                        </div>
+
+                        <div class="box229">
+                            <div class="box230">
+                                <div class="box231">
+                                    <span class="box232">Full-Stack Systems Engineering</span>
+                                    <span id="progVal1" class="box233">88%</span>
+                                </div>
+                                <div class="box234">
+                                    <div id="progBar1" style="width: 88%;" class="box235"></div>
+                                </div>
+                            </div>
+
+                            <div class="box236">
+                                <div class="box237">
+                                    <span class="box238">Interface Architecture &amp; Motion</span>
+                                    <span id="progVal2" class="box239">66%</span>
+                                </div>
+                                <div class="box240">
+                                    <div id="progBar2" style="width: 66%;" class="box241"></div>
+                                </div>
+                            </div>
+
+                            <div class="box242">
+                                <div class="box243">
+                                    <span class="box244">Applied Data &amp; Neural Pipelines</span>
+                                    <span id="progVal3" class="box245">62%</span>
+                                </div>
+                                <div class="box246">
+                                    <div id="progBar3" style="width: 62%;" class="box247"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="box248">
+                            <button type="button" id="simulateProgressBtn" class="box249">Simulate Study Session</button>
+                            <button type="button" id="downloadCertBtn" class="box250">Export Progress Report</button>
+                        </div>
+                    </div>
+
+                    <div class="box251">
+                        <div class="box252">
+                            <div class="box253">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div class="box254">
+                                <span class="box255">Logged Study Time</span>
+                                <strong id="studyHoursText" class="box256">21.5 Hours</strong>
+                            </div>
+                        </div>
+
+                        <div class="box257">
+                            <div class="box258">
+                                <i class="fa-solid fa-circle-check"></i>
+                            </div>
+                            <div class="box259">
+                                <span class="box260">Completed Code Labs</span>
+                                <strong id="labsPassedText" class="box261">28 / 30 Labs</strong>
+                            </div>
+                        </div>
+
+                        <div class="box262">
+                            <div class="box263">
+                                <i class="fa-solid fa-award"></i>
+                            </div>
+                            <div class="box264">
+                                <span class="box265">Earned Credentials</span>
+                                <strong class="box266">3 Certificates</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cabinet" class="box267 reveal-on-scroll">
+            <div class="box268">
+                <div class="box269">
+                    <span class="box270">STUDENT CABINET</span>
+                    <h2 class="box271">Personal Account &amp; Study Overview</h2>
+                </div>
+
+                <div class="box272">
+                    <div class="box273">
+                        <div class="box274">
+                            <div class="box275">
+                                <i class="fa-solid fa-user-graduate"></i>
+                            </div>
+                            <div class="box276">
+                                <h3 id="studentNameText" class="box277">Azizbek Karimov</h3>
+                                <span id="studentRoleText" class="box278">Full-Stack Track • ID #CRS-2026-804</span>
+                            </div>
+                            <span class="box279">Active Student</span>
+                        </div>
+
+                        <div class="box280">
+                            <div class="box281">
+                                <span class="box282">Academic Standing</span>
+                                <strong class="box283">Honors Cohort (GPA 3.92)</strong>
+                            </div>
+                            <div class="box284">
+                                <span class="box285">Assigned Mentor</span>
+                                <strong class="box286">Marcus Vance</strong>
+                            </div>
+                            <div class="box287">
+                                <span class="box288">Next Review Session</span>
+                                <strong class="box289">Thursday, 18:00</strong>
+                            </div>
+                            <div class="box290">
+                                <span class="box291">Portfolio Submissions</span>
+                                <strong class="box292">6 / 7 Approved</strong>
+                            </div>
+                        </div>
+
+                        <div class="box293">
+                            <button type="button" id="cabinetSyncBtn" class="box294">Refresh Cabinet</button>
+                            <button type="button" id="cabinetFocusBtn" class="box295">Switch Cohort View</button>
+                        </div>
+                    </div>
+
+                    <div class="box296">
+                        <div class="box297">
+                            <h3 class="box298">Enrolled Course Schedule</h3>
+                            <span class="box299">3 Active Tracks</span>
+                        </div>
+
+                        <div class="box300">
+                            <div class="box301">
+                                <span class="box302">01</span>
+                                <div class="box304">
+                                    <h4 class="box305">Full-Stack Systems Engineering</h4>
+                                    <span class="box306">Module 07 • API &amp; Schema Lab</span>
+                                </div>
+                                <span class="box307">88%</span>
+                            </div>
+
+                            <div class="box308">
+                                <span class="box309">02</span>
+                                <div class="box311">
+                                    <h4 class="box312">Interface Architecture &amp; Motion</h4>
+                                    <span class="box313">Module 05 • State &amp; Layout Systems</span>
+                                </div>
+                                <span class="box314">66%</span>
+                            </div>
+
+                            <div class="box315">
+                                <span class="box316">03</span>
+                                <div class="box318">
+                                    <h4 class="box319">Applied Data &amp; Neural Pipelines</h4>
+                                    <span class="box320">Module 04 • Dataset Evaluation</span>
+                                </div>
+                                <span class="box321">62%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="certificates" class="box322 reveal-on-scroll">
+            <div class="box323">
+                <div class="box324">
+                    <span class="box325">VERIFIED CERTIFICATES</span>
+                    <h2 class="box326">Earned Credentials &amp; Preview</h2>
+                </div>
+
+                <div class="box327">
+                    <div class="box328">
+                        <div data-cert="0" class="box329 active">
+                            <div class="box330">
+                                <span class="box331">CREDENTIAL #01</span>
+                                <span class="box332">VERIFIED</span>
+                            </div>
+                            <h3 class="box333">Full-Stack Systems Architecture</h3>
+                            <p class="box334">Completed backend architecture, REST &amp; database modules, and final lab review.</p>
+                            <div class="box335">
+                                <span class="box336">Issued Oct 2026</span>
+                                <button type="button" data-view-cert="0" class="box337">Preview Certificate</button>
+                            </div>
+                        </div>
+
+                        <div data-cert="1" class="box338">
+                            <div class="box339">
+                                <span class="box340">CREDENTIAL #02</span>
+                                <span class="box341">VERIFIED</span>
+                            </div>
+                            <h3 class="box342">UI Architecture &amp; Design Systems</h3>
+                            <p class="box343">Completed responsive layout engineering, component patterns, and motion labs.</p>
+                            <div class="box344">
+                                <span class="box345">Issued Nov 2026</span>
+                                <button type="button" data-view-cert="1" class="box346">Preview Certificate</button>
+                            </div>
+                        </div>
+
+                        <div data-cert="2" class="box347">
+                            <div class="box348">
+                                <span class="box349">CREDENTIAL #03</span>
+                                <span class="box350">VERIFIED</span>
+                            </div>
+                            <h3 class="box351">Relational Data &amp; Query Tuning</h3>
+                            <p class="box352">Completed indexing strategy, execution plan analysis, and data modeling labs.</p>
+                            <div class="box353">
+                                <span class="box354">Issued Dec 2026</span>
+                                <button type="button" data-view-cert="2" class="box355">Preview Certificate</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="certificatePreview" class="box356">
+                        <div class="box357">
+                            <div class="box358">
+                                <span class="box359"><i class="fa-solid fa-certificate"></i> OFFICIAL CERTIFICATE</span>
+                                <span id="certSerialText" class="box360">CRT-FS-9041</span>
+                            </div>
+                            <span id="certDateText" class="box361">Issued October 2026</span>
+                        </div>
+
+                        <div class="box362">
+                            <span class="box363">CERTIFICATE OF COMPLETION</span>
+                            <h3 id="certRecipientText" class="box364">Azizbek Karimov</h3>
+                            <p id="certProgramText" class="box365">has successfully completed all core modules, code labs, and architectural evaluations in Full-Stack Systems Architecture.</p>
+                        </div>
+
+                        <div class="box366">
+                            <div class="box367">
+                                <span class="box368">Final Assessment</span>
+                                <strong id="certScoreText" class="box369">96 / 100</strong>
+                            </div>
+                            <div class="box370">
+                                <span class="box371">Lead Instructor</span>
+                                <strong id="certMentorText" class="box372">Marcus Vance</strong>
+                            </div>
+                            <button type="button" id="verifyCertBtn" class="box373">Verify Credential</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="box412 reveal-on-scroll">
+            <div class="box413">
+                <div class="box414">
+                    <span class="box415">STUDENT COMMENTS</span>
+                    <h2 class="box416">Learner Feedback &amp; Discussions</h2>
+                </div>
+
+                <div class="box417">
+                    <form id="commentForm" class="box418">
+                        <div class="box419">
+                            <h3 class="box420">Write a Comment</h3>
+                            <div class="box421">
+                                <label for="commentAuthorInput" class="box422">Your Name</label>
+                                <input type="text" id="commentAuthorInput" placeholder="Enter your name" class="box423">
+                            </div>
+                            <div class="box424">
+                                <label for="commentCourseSelect" class="box425">Course Topic</label>
+                                <select id="commentCourseSelect" class="box426">
+                                    <option value="Full-Stack Systems Engineering">Full-Stack Systems Engineering</option>
+                                    <option value="Interface Architecture & Motion">Interface Architecture &amp; Motion</option>
+                                    <option value="Applied Data & Neural Pipelines">Applied Data &amp; Neural Pipelines</option>
+                                    <option value="Cloud Infrastructure & DevOps">Cloud Infrastructure &amp; DevOps</option>
+                                </select>
+                            </div>
+                            <div class="box427">
+                                <label for="commentTextInput" class="box428">Your Comment</label>
+                                <textarea id="commentTextInput" rows="4" placeholder="Share what you learned or ask a question..." class="box429"></textarea>
+                            </div>
+                            <button type="submit" id="commentSubmitBtn" class="box430">Post Comment</button>
+                        </div>
+                    </form>
+
+                    <div class="box431">
+                        <div class="box432">
+                            <h3 class="box433">Recent Comments</h3>
+                            <span id="commentsCountBadge" class="box434">3 Reviews</span>
+                        </div>
+
+                        <div class="box461">
+                            <button type="button" data-comment-filter="all" class="box462 active">All</button>
+                            <button type="button" data-comment-filter="Full-Stack Systems Engineering" class="box463">Full-Stack</button>
+                            <button type="button" data-comment-filter="Interface Architecture & Motion" class="box464">Frontend</button>
+                            <button type="button" data-comment-filter="Applied Data & Neural Pipelines" class="box465">Data &amp; AI</button>
+                        </div>
+
+                        <div id="commentsList" class="box435">
+                            <article data-comment-course="Full-Stack Systems Engineering" class="box436">
+                                <div class="box437">
+                                    <span class="box438">Jasurbek Tursunov</span>
+                                    <span class="box439">Full-Stack Systems Engineering</span>
+                                </div>
+                                <p class="box440">The database indexing walkthrough made slow query optimization much clearer during our backend lab.</p>
+                                <span class="box441">2 days ago</span>
+                            </article>
+
+                            <article data-comment-course="Interface Architecture & Motion" class="box442">
+                                <div class="box443">
+                                    <span class="box444">Madina Rustamova</span>
+                                    <span class="box445">Interface Architecture &amp; Motion</span>
+                                </div>
+                                <p class="box446">Clean layout breakdowns and practical state synchronization examples that are easy to apply right away.</p>
+                                <span class="box447">4 days ago</span>
+                            </article>
+
+                            <article data-comment-course="Applied Data & Neural Pipelines" class="box448">
+                                <div class="box449">
+                                    <span class="box450">Sardorbek Alimov</span>
+                                    <span class="box451">Applied Data &amp; Neural Pipelines</span>
+                                </div>
+                                <p class="box452">Structured evaluation steps helped me organize model experiments without messy notebooks.</p>
+                                <span class="box453">1 week ago</span>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="box374">
+        <div class="box375">
+            <div class="box376">
+                <div class="box377">
+                    <a href="#top" class="box378">
+                        <span class="box379">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </span>
+                        <span class="box380">COURSES.EDU</span>
+                    </a>
+                    <p class="box381">Structured technical courses, interactive lessons, personal progress tracking, and verified certificates.</p>
+                </div>
+
+                <div class="box382">
+                    <h4 class="box383">Platform</h4>
+                    <a href="#courses" class="box384">Courses</a>
+                    <a href="#lessons" class="box385">Lessons</a>
+                    <a href="#mentors" class="box386">Mentors</a>
+                    <a href="#progress" class="box387">Progress</a>
+                </div>
+
+                <div class="box388">
+                    <h4 class="box389">Student Area</h4>
+                    <a href="#cabinet" class="box390">Student Cabinet</a>
+                    <a href="#certificates" class="box391">Certificates</a>
+                    <a href="#reviews" class="box454">Comments</a>
+                    <a href="#top" class="box393">Top of Page</a>
+                </div>
+
+                <div class="box394">
+                    <h4 class="box395">Course Updates</h4>
+                    <p class="box396">Receive new module releases and cohort announcements.</p>
+                    <div class="box397">
+                        <input type="email" id="footerEmailInput" placeholder="Enter your email" class="box398">
+                        <button type="button" id="footerSubscribeBtn" class="box399">Join</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box400">
+                <span class="box401">COURSES.EDU Learning Platform</span>
+                <span class="box402">All Rights Reserved</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
